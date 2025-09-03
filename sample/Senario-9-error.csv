@@ -1,0 +1,2 @@
+max_exposure,expected,expected_absolute,calculated,difference
+-75.00,-75.00,75.00,100.00,25.00
