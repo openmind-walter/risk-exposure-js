@@ -1,4 +1,4 @@
 bet_id,market_id,selection_id,side,price,bet_size,size_matched
-BET001,MKT001,Team A,back,1.6,100,0
+BET001,MKT001,Team A,back,1.6,100,100
 BET002,MKT001,Draw,lay,2.1,130,0
 BET003,MKT001,Team B,lay,1.95,160,0
