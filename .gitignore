@@ -1,3 +1,4 @@
 node_modules
 **/*.xlsx
 .idea/
+create_scenarios.js
